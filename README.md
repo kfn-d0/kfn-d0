@@ -64,3 +64,5 @@
 
 - Portfolio: [cfprojects.pages.dev](https://cfprojects.pages.dev/)
 - GitHub: [@kfn-d0](https://github.com/kfn-d0)
+
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=kfn-d0&theme=default&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
