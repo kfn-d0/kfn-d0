@@ -1,2 +1,3 @@
-not a dev
-hello from brazil
+not a dev,
+hello from brazil,
+coding casually,
